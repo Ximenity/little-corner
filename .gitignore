@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+backend/data/
+backend/uploads/*
+!backend/uploads/.gitkeep
+.env
+# Additional secrets and local files
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
